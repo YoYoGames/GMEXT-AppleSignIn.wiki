@@ -39,7 +39,7 @@ This module includes a set of predefined constants that can be utilized for vari
 
 This function adds a scope for the sign in request to request additional pieces of user data.
 
-The additional data you can request are for an email address and the user's full name. These are requested using the constant.applesignin_scope|constant.mac_applesignin_scope constants.
+The additional data you can request are for an email address and the user's full name. These are requested using the [applesignin_scope](general#applesignin_scope) or [mac_applesignin_scope](general#mac_applesignin_scope) constants.
 
 <br>
 
@@ -234,7 +234,7 @@ switch (_event_id)
 }
 ```
 
-A global variable stores the sign in state for future reference, where -1 means not signed in / no action has been taken. You can use one of the constant.applesignin_state|constant.mac_applesignin_state extension constants to check for other states as required.
+A global variable stores the sign in state for future reference, where -1 means not signed in / no action has been taken. You can use one of the [applesignin_state](general#applesignin_state) or [mac_applesignin_state](general#mac_applesignin_state) extension constants to check for other states as required.
 
 <br>
 
@@ -250,7 +250,7 @@ This function retrieves the credential sign in state for your game.
 
 You supply the identity token string for the session (returned as part of the callback when you use the function [AppleSignIn_CrossPlatform_AuthoriseUser](general#applesignin_crossplatform_authoriseuser) and the function will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) where the {var.async_load} DS map **"id"** key will be `applesignin_credential_response` or `mac_applesignin_credential_response`.
 
-The [async_load](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map will then have a further key "response_json", which will hold a JSON string which can be parsed into a DS map using the function [json_decode](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_decode.htm). This map will have the key **"status"**, which will be one of the constant.applesignin_state|constant.mac_applesignin_state constants.
+The [async_load](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map will then have a further key "response_json", which will hold a JSON string which can be parsed into a DS map using the function [json_decode](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_decode.htm). This map will have the key **"status"**, which will be one of the [applesignin_state](general#applesignin_state) or [mac_applesignin_state](general#mac_applesignin_state) constants.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
