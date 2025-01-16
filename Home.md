@@ -11,7 +11,9 @@ We recommend that before doing anything with this extension, you take a moment t
 
 > [Apple Developer: Sign In With Apple](https://developer.apple.com/sign-in-with-apple/get-started/)
 
-The Sign In functionality is available on macOS, iOS and tvOS using the SDK and on all other platforms using OAuth.
+> [!NOTE]
+>
+>  The Sign In functionality is available on macOS, iOS and tvOS using the SDK as well as on all other platforms using OAuth.
 
 ## Guides
 
