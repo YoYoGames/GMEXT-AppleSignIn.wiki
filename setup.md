@@ -23,9 +23,9 @@ and add it into GameMaker as an [included file](https://manual.yoyogames.com/Set
 This profile should be valid for the **App ID**, **Team Identifier** and **Signing Identifier** used in the [Game Options](https://manual.yoyogames.com/Settings/Game_Options/macOS.htm).
 
 Once you have everything set up, it's simply a case of adding a button object into your game and having
-it call the appropriate functions when pressed, and then parsing the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) to get the necessary data from the callback.
+it call the appropriate functions when pressed, and then parsing the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) to get the necessary data from the callback.
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  This functionality cannot be tested by running the game from the GameMaker IDE
 > and it is required that you create an executable for the target platform to properly test.
